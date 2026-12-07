@@ -115,6 +115,22 @@
             box-shadow: 0 6px 20px rgba(40, 167, 69, 0.6);
         }
 
+        .cta-pulse {
+            box-sizing: border-box;
+            animation: cta-pulse 4s ease-in-out infinite;
+        }
+        .cta-pulse:hover,
+        .cta-pulse:focus-visible {
+            animation: none;
+        }
+        @keyframes cta-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.025); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .cta-pulse { animation: none; }
+        }
+
         .comments { margin-top: 3rem; }
         .comment {
             display: flex;
@@ -189,6 +205,8 @@
             </div>
         </section>
         
+        <a href="https://www.globalhealthpost.site/" class="cta cta-pulse">Watch the Full Presentation</a>
+
         <!-- 05 A GRANDE VIRADA -->
         <section class="turn">
             <h2>The "Broken Armor": Why Cleaning Failed</h2>
