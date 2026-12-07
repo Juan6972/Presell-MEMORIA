@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+    <meta name="robots" content="noindex, nofollow">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Elon Musk Reveals The 15-Second Vicks Trick For Memory Loss and Dementia!</title>
@@ -115,6 +116,28 @@
             box-shadow: 0 6px 20px rgba(40, 167, 69, 0.6);
         }
 
+        .review-cta {
+            box-sizing: border-box;
+            animation: review-cta-pulse 4s ease-in-out infinite;
+        }
+        .review-cta:hover,
+        .review-cta:focus-visible {
+            animation: none;
+        }
+        @keyframes review-cta-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.025); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .review-cta { animation: none; }
+        }
+        .review-note {
+            margin: 0;
+            text-align: center;
+            color: #555;
+            font-size: 0.875rem;
+        }
+
         .comments { margin-top: 3rem; }
         .comment {
             display: flex;
@@ -189,6 +212,9 @@
             </div>
         </section>
         
+        <p id="cta-review-note" class="review-note">Preview for approval. This button opens the current offer page.</p>
+        <a href="https://www.globalhealthpost.site/" class="cta review-cta" aria-describedby="cta-review-note">Watch the Report Live on CBS</a>
+
         <!-- 05 A GRANDE VIRADA -->
         <section class="turn">
             <h2>The "Broken Armor": Why Cleaning Failed</h2>
